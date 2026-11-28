@@ -1,0 +1,76 @@
+{
+  "item": {
+    "id": "com.dsh.sundial",
+    "restype": "quick_app",
+    "name": "寻星",
+    "description": "# 寻星\n\n抬起手腕，看见太阳和月亮此刻在天上的哪个方向。\n\n装好之后，手表上会多一个叫「寻星」的应用。打开它，屏幕就是一个会跟着你转身的天空罗盘 —— 盘面会随着你手腕的朝向转动，中间那枚三角形始终指着太阳（或月亮）的方向。\n\n---\n\n## 能做什么\n\n**看太阳**\n太阳此刻在哪个方位、离地平线多高，日出、日落、正午、白天有多长，一眼看到。\n\n**看月亮**\n除了方位和高度，还能看到月亮现在亮了百分之几、是盈是亏、到了月龄第几天、离地球多远。\n\n**指方向**\n不再只是「日落 17:38」这样的数字。盘面就是天空：圆心是头顶正上方，外圈是地平线。三角形指哪儿，你就抬头往哪儿看。\n\n---\n\n## 怎么用\n\n| 你的动作 | 会发生什么 |\n| --- | --- |\n| 向左滑 | 从罗盘翻到详细数据页 |\n| 向右滑 | 回到罗盘；在罗盘页向右滑 = 退出应用 |\n| 点右上角「设置 ›」 | 打开设置菜单 |\n| 在设置里点「修改城市」 | 先选省，再选市，再选区县 |\n| 在设置里点「修改天体」 | 在太阳和月球之间切换 |\n\n**小提示**\n\n- 三角形变暗，表示这个天体现在在地平线以下，还没升起来或已经落下。\n- 盘面上的东南西北会跟着你转动，所以不用自己找北 —— 屏幕正上方就是你正对的方向。\n- 旁边有磁铁、金属桌角、电动车时，罗盘可能会偏，挪开就好。\n\n---\n\n## 第一次使用\n\n1. 打开「寻星」\n2. 向左滑到详细数据页\n3. 点右上角「设置」，选「修改城市」，找到你在的地方\n4. 返回罗盘，方向和太阳位置就准了\n\n选过的城市会记住，下次打开不用再选。\n\n---\n\n## 常见问题\n\n**罗盘不转怎么办？**\n部分手环型号没有开放指南针权限（小米手环没有开放指南针权限，而红米手表开放了），这时应用会提示「无罗盘」，方向将按正北朝上显示，需要你自己把表盘顶边对准北方。\n\n**太阳位置和手机上的天文 App 差一点？**\n差一两度是正常的，受城市坐标取整和手表时间影响，用来判断方向完全够。\n\n**月亮上没有「月出月落」？**\n目前提供的是方位、高度、亮度和月龄等信息，月出月落还在做。\n\n---\n\n寻星 · 版本 0.4.0 · 作者 lzy",
+    "preview": [
+      "media/1000066322.png",
+      "media/1000066321.png",
+      "media/1000066320.png",
+      "media/1000066319.png"
+    ],
+    "icon": "media/1000066311.png",
+    "cover": "media/1000066333.png",
+    "author": [
+      {
+        "name": "lzylzy11641",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    },
+    "xmrw5": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    },
+    "xmb9p": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    },
+    "xmb10p": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    },
+    "xmws441": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    },
+    "xmws4": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    },
+    "xmws541": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    },
+    "xmws5": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    },
+    "xmws4xring": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    },
+    "xmws3": {
+      "version": "0.4.2",
+      "file_name": "downloads/寻星v0.4.2.rpk",
+      "versionCode": 16
+    }
+  },
+  "ext": {}
+}
